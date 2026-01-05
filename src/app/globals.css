@@ -1,0 +1,36 @@
+:root { color-scheme: light; }
+* { box-sizing: border-box; }
+body { margin: 0; font-family: ui-sans-serif, system-ui, -apple-system, Segoe UI, Roboto, Arial; background: #f5f5f5; color: #111; }
+a { color: inherit; }
+.container { max-width: 1400px; margin: 0 auto; padding: 20px; }
+.card { background: white; border-radius: 12px; padding: 16px; box-shadow: 0 2px 6px rgba(0,0,0,.08); }
+.row { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn { border: 0; padding: 10px 14px; border-radius: 10px; cursor: pointer; font-weight: 600; }
+.btn:disabled { opacity: .55; cursor: not-allowed; }
+.btnPrimary { background: #2563eb; color: #fff; }
+.btnDanger { background: #dc2626; color: #fff; }
+.btnSuccess { background: #16a34a; color: #fff; }
+.btnWarn { background: #f59e0b; color: #111; }
+.input, .select, .textarea { width: 100%; padding: 10px; border-radius: 10px; border: 1px solid #d1d5db; font: inherit; }
+.muted { color: #6b7280; font-size: 13px; }
+.pill { padding: 5px 10px; border-radius: 999px; background: #eef2ff; color: #1e3a8a; font-size: 12px; font-weight: 700; }
+.header { background: #111827; color: #fff; padding: 16px; border-radius: 12px; display: flex; justify-content: space-between; align-items: center; gap: 12px; flex-wrap: wrap; }
+.h1 { font-size: 24px; font-weight: 800; }
+.gridStats { display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 14px; }
+.kanban { display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 14px; }
+.col { background: #eef2f7; border-radius: 12px; padding: 12px; }
+.task { background: #fff; border-radius: 10px; padding: 12px; margin-bottom: 10px; border-left: 4px solid #2563eb; cursor: pointer; position: relative; }
+.task.high { border-left-color: #dc2626; }
+.task.medium { border-left-color: #f59e0b; }
+.task.low { border-left-color: #16a34a; }
+.taskTitle { font-weight: 800; font-size: 14px; margin-bottom: 6px; }
+.taskMeta { font-size: 12px; color: #6b7280; }
+.iconBtn { position: absolute; top: 10px; right: 10px; border: 0; background: transparent; cursor: pointer; font-size: 16px; }
+.modalBackdrop { position: fixed; inset: 0; background: rgba(0,0,0,.45); display: flex; align-items: center; justify-content: center; padding: 20px; z-index: 50; }
+.modal { background: #fff; border-radius: 14px; padding: 16px; width: 100%; max-width: 520px; max-height: 85vh; overflow: auto; }
+.overlay { position: fixed; inset: 0; background: #fff; z-index: 60; overflow: auto; }
+.overlayBar { position: sticky; top: 0; background: #fff; border-bottom: 1px solid #e5e7eb; padding: 12px 16px; display: flex; justify-content: space-between; gap: 10px; align-items: center; }
+.overlayBody { max-width: 780px; margin: 0 auto; padding: 16px; }
+.noticeErr { background: #fee2e2; color: #7f1d1d; padding: 10px 12px; border-radius: 12px; margin-bottom: 10px; }
+.noticeOk { background: #dcfce7; color: #14532d; padding: 10px 12px; border-radius: 12px; margin-bottom: 10px; }
+hr { border: 0; border-top: 1px solid #e5e7eb; margin: 12px 0; }
